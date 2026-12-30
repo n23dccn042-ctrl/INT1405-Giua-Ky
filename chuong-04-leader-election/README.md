@@ -71,7 +71,7 @@ Chạy từ thư mục gốc của repo:
 
 ```bash
 cd chuong-04-leader-election
-python3 run_demo.py --output execution_trace.log
+python3 run_demo.py
 python3 -m unittest -v
 ```
 
@@ -82,10 +82,6 @@ Demo chạy khoảng 4 giây và tự dừng mọi process. Thứ tự một s�
 **Chạy demo**
 
 ![Chạy demo](images/terminal.png)
-
-**Chạy kiểm thử**
-
-![Chạy kiểm thử](images/tests.png)
 
 ## Các tệp
 

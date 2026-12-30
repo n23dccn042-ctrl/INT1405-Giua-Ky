@@ -58,7 +58,7 @@ Chạy từ thư mục gốc của repo:
 
 ```bash
 cd chuong-08-gossip-quorum
-python3 run_demo.py --output execution_trace.log
+python3 run_demo.py
 python3 -m unittest -v
 ```
 
@@ -75,10 +75,6 @@ Các lệnh: `write user1 Bob`, `read user1`, `delete user1`, `state`, `sync S1 
 **Chạy demo**
 
 ![Chạy demo](images/terminal.png)
-
-**Chạy kiểm thử**
-
-![Chạy kiểm thử](images/tests.png)
 
 ## Các tệp
 

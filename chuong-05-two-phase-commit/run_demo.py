@@ -8,6 +8,7 @@ from pathlib import Path
 from cluster import PARTICIPANTS, Cluster
 from two_phase_commit import ProtocolError
 
+HERE = Path(__file__).resolve().parent
 WAL_FILENAMES = ("coordinator.wal", "P1.wal", "P2.wal", "P3.wal")
 
 
@@ -72,12 +73,11 @@ def run_demo(wal_dir: Path, echo=None) -> list[str]:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--wal-dir", type=Path, default=Path("wal"), help="thư mục chứa WAL")
-    parser.add_argument("--output", type=Path, help="ghi thêm trace ra tệp này")
+    parser.add_argument("--wal-dir", type=Path, default=HERE / "wal", help="thư mục chứa WAL")
+    parser.add_argument("--output", type=Path, default=HERE / "execution_trace.log", help="tệp ghi trace")
     arguments = parser.parse_args()
     lines = run_demo(arguments.wal_dir, echo=print)
-    if arguments.output is not None:
-        arguments.output.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    arguments.output.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

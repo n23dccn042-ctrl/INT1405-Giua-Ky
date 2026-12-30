@@ -5,6 +5,8 @@ from pathlib import Path
 
 from bully_election import Cluster
 
+HERE = Path(__file__).resolve().parent
+
 
 def run_demo(echo=print) -> list[str]:
     with Cluster(echo=echo) as cluster:
@@ -29,11 +31,10 @@ def run_demo(echo=print) -> list[str]:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", type=Path, help="ghi thêm trace ra tệp này")
+    parser.add_argument("--output", type=Path, default=HERE / "execution_trace.log", help="tệp ghi trace")
     arguments = parser.parse_args()
     trace = run_demo()
-    if arguments.output:
-        arguments.output.write_text("\n".join(trace) + "\n", encoding="utf-8")
+    arguments.output.write_text("\n".join(trace) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

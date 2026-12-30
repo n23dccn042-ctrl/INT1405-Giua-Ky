@@ -58,7 +58,7 @@ Chạy từ thư mục gốc của repo:
 
 ```bash
 cd chuong-05-two-phase-commit
-python3 run_demo.py --output execution_trace.log
+python3 run_demo.py
 python3 -m unittest -v
 ```
 
@@ -69,10 +69,6 @@ Mỗi lần chạy, demo tạo lại 4 tệp trong thư mục `wal/`.
 **Chạy demo**
 
 ![Chạy demo](images/terminal.png)
-
-**Chạy kiểm thử**
-
-![Chạy kiểm thử](images/tests.png)
 
 ## Các tệp
 

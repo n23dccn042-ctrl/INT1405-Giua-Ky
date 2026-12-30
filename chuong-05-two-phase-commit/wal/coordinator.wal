@@ -1,8 +1,8 @@
-{"details":{},"node_id":"COORD","state":"START_2PC","timestamp":"2026-12-30T15:42:57.432858+00:00","tx_id":"101"}
-{"details":{"votes":{"P1":"VOTE_COMMIT","P2":"VOTE_COMMIT","P3":"VOTE_COMMIT"}},"node_id":"COORD","state":"GLOBAL_COMMIT","timestamp":"2026-12-30T15:42:57.437890+00:00","tx_id":"101"}
-{"details":{},"node_id":"COORD","state":"START_2PC","timestamp":"2026-12-30T15:42:57.443697+00:00","tx_id":"102"}
-{"details":{"votes":{"P1":"VOTE_COMMIT","P2":"VOTE_COMMIT","P3":"VOTE_ABORT"}},"node_id":"COORD","state":"GLOBAL_ABORT","timestamp":"2026-12-30T15:42:57.445353+00:00","tx_id":"102"}
-{"details":{},"node_id":"COORD","state":"START_2PC","timestamp":"2026-12-30T15:42:57.547700+00:00","tx_id":"103"}
-{"details":{"votes":{"P1":"VOTE_COMMIT","P2":"VOTE_COMMIT","P3":"VOTE_COMMIT"}},"node_id":"COORD","state":"GLOBAL_COMMIT","timestamp":"2026-12-30T15:42:57.549379+00:00","tx_id":"103"}
-{"details":{},"node_id":"COORD","state":"START_2PC","timestamp":"2026-12-30T15:42:57.646572+00:00","tx_id":"104"}
-{"details":{"votes":{}},"node_id":"COORD","state":"GLOBAL_ABORT","timestamp":"2026-12-30T15:42:57.761292+00:00","tx_id":"104"}
+{"details":{},"node_id":"COORD","state":"START_2PC","timestamp":"2026-12-30T16:25:56.174381+00:00","tx_id":"101"}
+{"details":{"votes":{"P1":"VOTE_COMMIT","P2":"VOTE_COMMIT","P3":"VOTE_COMMIT"}},"node_id":"COORD","state":"GLOBAL_COMMIT","timestamp":"2026-12-30T16:25:56.180274+00:00","tx_id":"101"}
+{"details":{},"node_id":"COORD","state":"START_2PC","timestamp":"2026-12-30T16:25:56.184335+00:00","tx_id":"102"}
+{"details":{"votes":{"P1":"VOTE_COMMIT","P2":"VOTE_COMMIT","P3":"VOTE_ABORT"}},"node_id":"COORD","state":"GLOBAL_ABORT","timestamp":"2026-12-30T16:25:56.185749+00:00","tx_id":"102"}
+{"details":{},"node_id":"COORD","state":"START_2PC","timestamp":"2026-12-30T16:25:56.293452+00:00","tx_id":"103"}
+{"details":{"votes":{"P1":"VOTE_COMMIT","P2":"VOTE_COMMIT","P3":"VOTE_COMMIT"}},"node_id":"COORD","state":"GLOBAL_COMMIT","timestamp":"2026-12-30T16:25:56.295056+00:00","tx_id":"103"}
+{"details":{},"node_id":"COORD","state":"START_2PC","timestamp":"2026-12-30T16:25:56.407653+00:00","tx_id":"104"}
+{"details":{"votes":{}},"node_id":"COORD","state":"GLOBAL_ABORT","timestamp":"2026-12-30T16:25:56.500098+00:00","tx_id":"104"}

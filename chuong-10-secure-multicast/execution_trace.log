@@ -1,13 +1,13 @@
-[KEY_SERVER] PID=76436 localhost TCP port=56390; capacity=8, height=3.
+[KEY_SERVER] PID=95994 localhost TCP port=60833; capacity=8, height=3.
 [CLOCK] Demo injects server-local 12:00:00; normal serve() uses actual local time.
-[CLIENT_0] PID=76440 authenticated; joined with only its path keys.
-[CLIENT_1] PID=76444 authenticated; joined with only its path keys.
-[CLIENT_2] PID=76451 authenticated; joined with only its path keys.
-[CLIENT_3] PID=76454 authenticated; joined with only its path keys.
-[CLIENT_4] PID=76455 authenticated; joined with only its path keys.
-[CLIENT_5] PID=76457 authenticated; joined with only its path keys.
-[CLIENT_6] PID=76459 authenticated; joined with only its path keys.
-[CLIENT_7] PID=76460 authenticated; joined with only its path keys.
+[CLIENT_0] PID=96009 authenticated; joined with only its path keys.
+[CLIENT_1] PID=96017 authenticated; joined with only its path keys.
+[CLIENT_2] PID=96031 authenticated; joined with only its path keys.
+[CLIENT_3] PID=96036 authenticated; joined with only its path keys.
+[CLIENT_4] PID=96038 authenticated; joined with only its path keys.
+[CLIENT_5] PID=96041 authenticated; joined with only its path keys.
+[CLIENT_6] PID=96044 authenticated; joined with only its path keys.
+[CLIENT_7] PID=96049 authenticated; joined with only its path keys.
 [EXCLUSION] Entrant 7 cannot decrypt recorded past ciphertext: AES-GCM InvalidTag.
 [MULTICAST] One AES-256-GCM application envelope; all 8 independent clients decrypted it.
 [LEAVE] Member 7 revoked; 5 encrypted blocks, lecture upper bound 2h=6; 7 TCP rekey deliveries.

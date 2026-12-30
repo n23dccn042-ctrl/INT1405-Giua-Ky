@@ -98,10 +98,6 @@ Xuất lại đặc tả: `python3 order_service.py --export-openapi`.
 
 ![Chạy demo](images/terminal.png)
 
-**Chạy kiểm thử**
-
-![Chạy kiểm thử](images/tests.png)
-
 ## Các tệp
 
 | Tệp | Nội dung |

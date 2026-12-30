@@ -13,9 +13,9 @@ def require(condition, message):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--output', default='execution_trace.log')
+    parser.add_argument('--output', type=Path, default=Path(__file__).resolve().parent / 'execution_trace.log')
     args = parser.parse_args()
-    output = Path(args.output)
+    output = args.output
     output.parent.mkdir(parents=True, exist_ok=True)
     with output.open('w', encoding='utf-8', buffering=1) as trace:
         def emit(line):

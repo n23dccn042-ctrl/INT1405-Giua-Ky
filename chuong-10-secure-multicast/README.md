@@ -77,10 +77,6 @@ Demo tự ghi `execution_trace.log`. Giờ của server trong demo được cố
 
 ![Chạy demo](images/terminal.png)
 
-**Chạy kiểm thử**
-
-![Chạy kiểm thử](images/tests.png)
-
 ## Các tệp
 
 | Tệp | Nội dung |
