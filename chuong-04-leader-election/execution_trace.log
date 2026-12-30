@@ -1,8 +1,8 @@
-[SYSTEM] P1 started: PID=95973, port=60695
-[SYSTEM] P2 started: PID=95992, port=60696
-[SYSTEM] P3 started: PID=96008, port=60697
-[SYSTEM] P4 started: PID=96015, port=60698
-[SYSTEM] P5 started: PID=96030, port=60699
+[SYSTEM] P1 started: PID=8986, port=63767
+[SYSTEM] P2 started: PID=8987, port=63768
+[SYSTEM] P3 started: PID=8988, port=63769
+[SYSTEM] P4 started: PID=8989, port=63770
+[SYSTEM] P5 started: PID=8990, port=63771
 [SYSTEM] Initial leader is P5.
 [SYSTEM] === Scenario 1: coordinator P5 crashes ===
 [SYSTEM] Process P5 killed (exit code -9).
@@ -16,13 +16,13 @@
 [P2] Recv OK <- P4
 [P4] Send ELECTION -> P5
 [P2] Timeout waiting for P5
-[P4] Recv ELECTION <- P3; reply OK
-[P3] Recv OK <- P4
-[P3] Timeout waiting for P5
 [P4] Timeout waiting for P5
 [P4] No higher process replied -> NEW LEADER!
 [P4] Broadcast COORDINATOR victory to P1, P2, P3
+[P4] Recv ELECTION <- P3; reply OK
+[P3] Recv OK <- P4
 [P1] Recv COORDINATOR <- P4; leader is P4
+[P3] Timeout waiting for P5
 [P2] Recv COORDINATOR <- P4; leader is P4
 [P3] Recv COORDINATOR <- P4; leader is P4
 [SYSTEM] Verification passed: P1, P2, P3, P4 agree that P4 is leader.
@@ -31,14 +31,14 @@
 [P2] Timeout detected! P4 is silent. Initiating Election...
 [P2] Send ELECTION -> P3, P4, P5
 [P3] Recv ELECTION <- P2; reply OK
-[P3] Send ELECTION -> P4, P5
 [P2] Recv OK <- P3
+[P3] Send ELECTION -> P4, P5
 [P2] Timeout waiting for P4
 [P3] Timeout waiting for P4
+[P2] Timeout waiting for P5
 [P3] Timeout waiting for P5
 [P3] No higher process replied -> NEW LEADER!
 [P3] Broadcast COORDINATOR victory to P1, P2
-[P2] Timeout waiting for P5
 [P1] Recv COORDINATOR <- P3; leader is P3
 [P2] Recv COORDINATOR <- P3; leader is P3
 [SYSTEM] Verification passed: P1, P2, P3 agree that P3 is leader.

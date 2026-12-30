@@ -1,9 +1,9 @@
 [SYSTEM] Five independent replica processes, TCP localhost:
-  S1: PID=95980, address=('127.0.0.1', 60700)
-  S2: PID=95984, address=('127.0.0.1', 60701)
-  S3: PID=95986, address=('127.0.0.1', 60702)
-  S4: PID=95988, address=('127.0.0.1', 60703)
-  S5: PID=95989, address=('127.0.0.1', 60704)
+  S1: PID=9388, address=('127.0.0.1', 64111)
+  S2: PID=9389, address=('127.0.0.1', 64112)
+  S3: PID=9390, address=('127.0.0.1', 64113)
+  S4: PID=9391, address=('127.0.0.1', 64114)
+  S5: PID=9392, address=('127.0.0.1', 64115)
 [CLIENT] WRITE key='user1' value='Bob' NW=3 Ver 1
 [S1] Write ACK Ver 1
 [S2] Write ACK Ver 1

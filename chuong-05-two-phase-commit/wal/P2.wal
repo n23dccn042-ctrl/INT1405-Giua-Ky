@@ -1,8 +1,8 @@
-{"details":{},"node_id":"P2","state":"VOTE_COMMIT","timestamp":"2026-12-30T16:25:56.179051+00:00","tx_id":"101"}
-{"details":{},"node_id":"P2","state":"GLOBAL_COMMIT","timestamp":"2026-12-30T16:25:56.181319+00:00","tx_id":"101"}
-{"details":{},"node_id":"P2","state":"VOTE_COMMIT","timestamp":"2026-12-30T16:25:56.185229+00:00","tx_id":"102"}
-{"details":{},"node_id":"P2","state":"GLOBAL_ABORT","timestamp":"2026-12-30T16:25:56.186551+00:00","tx_id":"102"}
-{"details":{},"node_id":"P2","state":"VOTE_COMMIT","timestamp":"2026-12-30T16:25:56.294352+00:00","tx_id":"103"}
-{"details":{},"node_id":"P2","state":"GLOBAL_COMMIT","timestamp":"2026-12-30T16:25:56.380190+00:00","tx_id":"103"}
-{"details":{},"node_id":"P2","state":"VOTE_COMMIT","timestamp":"2026-12-30T16:25:56.408859+00:00","tx_id":"104"}
-{"details":{},"node_id":"P2","state":"GLOBAL_ABORT","timestamp":"2026-12-30T16:25:56.503631+00:00","tx_id":"104"}
+{"details":{},"node_id":"P2","state":"VOTE_COMMIT","timestamp":"2026-12-30T16:55:21.984861+00:00","tx_id":"101"}
+{"details":{},"node_id":"P2","state":"GLOBAL_COMMIT","timestamp":"2026-12-30T16:55:21.986930+00:00","tx_id":"101"}
+{"details":{},"node_id":"P2","state":"VOTE_COMMIT","timestamp":"2026-12-30T16:55:21.990917+00:00","tx_id":"102"}
+{"details":{},"node_id":"P2","state":"GLOBAL_ABORT","timestamp":"2026-12-30T16:55:21.992853+00:00","tx_id":"102"}
+{"details":{},"node_id":"P2","state":"VOTE_COMMIT","timestamp":"2026-12-30T16:55:22.083667+00:00","tx_id":"103"}
+{"details":{},"node_id":"P2","state":"GLOBAL_COMMIT","timestamp":"2026-12-30T16:55:22.171896+00:00","tx_id":"103"}
+{"details":{},"node_id":"P2","state":"VOTE_COMMIT","timestamp":"2026-12-30T16:55:22.199219+00:00","tx_id":"104"}
+{"details":{},"node_id":"P2","state":"GLOBAL_ABORT","timestamp":"2026-12-30T16:55:22.294615+00:00","tx_id":"104"}

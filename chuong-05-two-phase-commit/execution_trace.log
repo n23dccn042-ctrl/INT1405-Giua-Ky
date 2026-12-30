@@ -1,18 +1,18 @@
-[SYSTEM] P1 started: PID=95977, port=60731
-[SYSTEM] P2 started: PID=96003, port=60826
-[SYSTEM] P3 started: PID=96010, port=60901
-[SYSTEM] COORD started: PID=96027, port=60930
+[SYSTEM] P1 started: PID=9248, port=64042
+[SYSTEM] P2 started: PID=9249, port=64043
+[SYSTEM] P3 started: PID=9250, port=64044
+[SYSTEM] COORD started: PID=9251, port=64045
 [SYSTEM] === Scenario 1: all participants vote commit ===
 [COORD] Tx 101 Started -> Log START_2PC
 [COORD] Multicast VOTE_REQUEST
-[P3] Log VOTE_COMMIT -> Reply VOTE_COMMIT
 [P2] Log VOTE_COMMIT -> Reply VOTE_COMMIT
 [P1] Log VOTE_COMMIT -> Reply VOTE_COMMIT
+[P3] Log VOTE_COMMIT -> Reply VOTE_COMMIT
 [COORD] Recv all VOTE_COMMIT -> Log GLOBAL_COMMIT
 [COORD] Multicast GLOBAL_COMMIT
-[P3] Recv GLOBAL_COMMIT -> Apply -> Reply ACK
-[P2] Recv GLOBAL_COMMIT -> Apply -> Reply ACK
 [P1] Recv GLOBAL_COMMIT -> Apply -> Reply ACK
+[P2] Recv GLOBAL_COMMIT -> Apply -> Reply ACK
+[P3] Recv GLOBAL_COMMIT -> Apply -> Reply ACK
 [SYSTEM] Tx 101 Committed Cleanly.
 [SYSTEM] === Scenario 2: P3 votes abort, then reboots from its WAL ===
 [COORD] Tx 102 Started -> Log START_2PC
@@ -22,8 +22,8 @@
 [P1] Log VOTE_COMMIT -> Reply VOTE_COMMIT
 [COORD] Recv VOTE_ABORT -> Log GLOBAL_ABORT
 [COORD] Multicast GLOBAL_ABORT
-[P3] Recv GLOBAL_ABORT -> Rollback -> Reply ACK
 [P2] Recv GLOBAL_ABORT -> Rollback -> Reply ACK
+[P3] Recv GLOBAL_ABORT -> Rollback -> Reply ACK
 [P1] Recv GLOBAL_ABORT -> Rollback -> Reply ACK
 [SYSTEM] Tx 102 Aborted Cleanly.
 [SYSTEM] P3 is down (exit code -9).
@@ -32,8 +32,8 @@
 [SYSTEM] === Scenario 3: P2 crashes in READY and asks for the decision ===
 [COORD] Tx 103 Started -> Log START_2PC
 [COORD] Multicast VOTE_REQUEST
-[P1] Log VOTE_COMMIT -> Reply VOTE_COMMIT
 [P2] Log VOTE_COMMIT -> Reply VOTE_COMMIT
+[P1] Log VOTE_COMMIT -> Reply VOTE_COMMIT
 [P3] Log VOTE_COMMIT -> Reply VOTE_COMMIT
 [COORD] Recv all VOTE_COMMIT -> Log GLOBAL_COMMIT
 [COORD] Multicast GLOBAL_COMMIT
@@ -50,16 +50,16 @@
 [COORD] Tx 104 Started -> Log START_2PC
 [COORD] Multicast VOTE_REQUEST
 [P1] Log VOTE_COMMIT -> Reply VOTE_COMMIT
-[P3] Log VOTE_COMMIT -> Reply VOTE_COMMIT
 [P2] Log VOTE_COMMIT -> Reply VOTE_COMMIT
+[P3] Log VOTE_COMMIT -> Reply VOTE_COMMIT
 [COORD] CRASH after collecting votes, before logging a decision
 [SYSTEM] COORD is down (exit code 86).
 [SYSTEM] P1, P2, P3 are BLOCKED in READY: no one may decide alone.
 [SYSTEM] Rebooting COORD.
 [COORD] Recovery: Tx 104 has START_2PC but no decision -> Log GLOBAL_ABORT
 [COORD] Multicast GLOBAL_ABORT
-[P3] Recv GLOBAL_ABORT -> Rollback -> Reply ACK
-[P2] Recv GLOBAL_ABORT -> Rollback -> Reply ACK
 [P1] Recv GLOBAL_ABORT -> Rollback -> Reply ACK
+[P2] Recv GLOBAL_ABORT -> Rollback -> Reply ACK
+[P3] Recv GLOBAL_ABORT -> Rollback -> Reply ACK
 [SYSTEM] Tx 104 Aborted Cleanly.
 [SYSTEM] ALL CHECKS PASSED

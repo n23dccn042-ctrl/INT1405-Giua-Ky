@@ -1,4 +1,4 @@
-[S5] Listening on ('127.0.0.1', 60704); gossip interval=2.0s
+[S5] Listening on ('127.0.0.1', 64115); gossip interval=2.0s
 [GOSSIP] S5 merged incoming state
 [GOSSIP] S5 <-> S1 Push-Pull completed
 [GOSSIP] S5 merged incoming state
