@@ -1,0 +1,31 @@
+[SYSTEM] Real localhost HTTP; fresh random signing secret; no tokens logged.
+[HTTP GET /api/v1/orders] -> 401 UNAUTHORIZED
+[CLIENT] GET /api/v1/orders -> 401; state=-
+[HTTP POST /api/v1/orders] -> 400 BAD REQUEST
+[CLIENT] POST /api/v1/orders -> 400; state=-
+[HTTP POST /api/v1/orders] -> 201 CREATED
+[CLIENT] POST /api/v1/orders -> 201; state=PENDING
+[HTTP GET /api/v1/orders/1] -> 200 OK
+[CLIENT] GET /api/v1/orders/1 -> 200; state=PENDING
+[HTTP PUT /api/v1/orders/1] -> 200 OK
+[CLIENT] PUT /api/v1/orders/1 -> 200; state=PENDING
+[HTTP PUT /api/v1/orders/1] -> 200 OK
+[CLIENT] PUT /api/v1/orders/1 -> 200; state=PENDING
+[HTTP POST /api/v1/orders/1/pay] -> 200 OK
+[CLIENT] POST /api/v1/orders/1/pay -> 200; state=PAID
+[HTTP DELETE /api/v1/orders/1] -> 409 CONFLICT
+[CLIENT] DELETE /api/v1/orders/1 -> 409; state=-
+[HTTP POST /api/v1/orders/1/ship] -> 200 OK
+[CLIENT] POST /api/v1/orders/1/ship -> 200; state=SHIPPED
+[HTTP POST /api/v1/orders/1/cancel] -> 409 CONFLICT
+[CLIENT] POST /api/v1/orders/1/cancel -> 409; state=-
+[HTTP POST /api/v1/orders] -> 201 CREATED
+[CLIENT] POST /api/v1/orders -> 201; state=PENDING
+[HTTP POST /api/v1/orders/2/cancel] -> 200 OK
+[CLIENT] POST /api/v1/orders/2/cancel -> 200; state=CANCELLED
+[HTTP DELETE /api/v1/orders/2] -> 200 OK
+[CLIENT] DELETE /api/v1/orders/2 -> 200; state=-
+[HTTP GET /api/v1/orders/2] -> 404 NOT FOUND
+[CLIENT] GET /api/v1/orders/2 -> 404; state=-
+[HTTP GET /openapi.yaml] -> 200 OK
+PASS: CRUD, idempotent PUT, JWT rejection, links, transitions, conflicts and contract.
